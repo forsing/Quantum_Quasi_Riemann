@@ -90,9 +90,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3186,17 +3186,17 @@ Qiskit 12 Qubits | CRT Fourier | Exact Coherent MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54862486
 TEST       | NLL 16.54880896
-NEXT       | 01 06 08 22 28 37 38
+NEXT       | 01 x 08 y 28 z 38
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54836874
 TEST       | NLL 16.54915304
-NEXT       | 09 13 22 30 31 36 37
+NEXT       | 09 x 22 y 31 z 37
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54672305
 TEST       | NLL 16.54888742
-NEXT       | 04 19 21 23 30 36 38
+NEXT       | 04 x 21 y 30 z 38
 
 ==================================================================
 """
